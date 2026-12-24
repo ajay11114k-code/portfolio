@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Portfolio | Full-Stack Intern</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100">
+	<header class="border-b border-slate-800 sticky top-0 bg-slate-950/90 backdrop-blur">
+		<nav class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+  <a href="#home" class="font-bold text-lg whitespace-nowrap">AJAY K</a>
+  <div class="flex items-center gap-3 sm:gap-6 text-xs sm:text-sm">
+    <a href="#about" class="hover:text-sky-400">About</a>
+    <a href="#skills" class="hover:text-sky-400">Skills</a>
+    <a href="#projects" class="hover:text-sky-400">Projects</a>
+    <a href="#contact" class="hover:text-sky-400">Contact</a>
+    <button id="themeBtn" type="button" class="px-2.5 py-1 rounded border border-slate-700 hover:border-sky-400">Light</button>
+  </div>
+</nav>
+	</header>
+
+	<main class="max-w-5xl mx-auto px-4 py-12 space-y-16">
+	
+		<section id="home" class="space-y-3">
+			<img
+  src="images/profile.jpeg"
+  alt="Profile photo of AJAY K"
+  class="w-28 h-28 rounded-full object-cover border border-slate-700"
+/>
+			<p class="text-sky-400 text-sm font-medium">Full-Stack Development Intern</p>
+			<h1 class="text-4xl font-bold">Hi, I am AJAY K.</h1>
+			<p class="text-slate-400 max-w-2xl">I build responsive web applications with clean UI, accessible markup, and practical JavaScript.</p>
+		</section>
+
+	<section id="about" class="space-y-2">
+      <h2 class="text-2xl font-semibold">About</h2>
+      <p class="text-slate-400">
+        I am a computer science student and full-stack development intern focused on building clean, responsive web apps with HTML, Tailwind CSS, and JavaScript.
+      </p>
+    </section>
+
+		<section id="skills" class="space-y-3">
+			<h2 class="text-2xl font-semibold">Skills</h2>
+			<div class="flex flex-wrap gap-2 text-sm">
+				<span class="px-3 py-1 rounded bg-slate-800">HTML5</span>
+				<span class="px-3 py-1 rounded bg-slate-800">Tailwind CSS</span>
+				<span class="px-3 py-1 rounded bg-slate-800">JavaScript</span>
+				<span class="px-3 py-1 rounded bg-slate-800">Python</span>
+				<span class="px-3 py-1 rounded bg-slate-800">Git</span>
+			</div>
+		</section>
+
+<section id="projects" class="space-y-4">
+  <div>
+    <h2 class="text-2xl font-semibold">Projects</h2>
+    <p class="text-slate-400 text-sm">Starter builds created during internship practice (no backend yet).</p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- Project 1 -->
+    <article class="border border-slate-800 rounded-xl p-5 bg-slate-900/60 space-y-3">
+      <span class="inline-block text-xs px-2.5 py-1 rounded bg-sky-500/15 text-sky-300">Practice Build</span>
+      <h3 class="text-lg font-semibold">Personal Portfolio Layout</h3>
+      <p class="text-sm text-slate-400">
+        Responsive sections, semantic HTML, profile image integration, and mobile-first spacing.
+      </p>
+      <p class="text-xs text-slate-500">HTML · CSS · Tailwind / Bootstrap</p>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="border border-slate-800 rounded-xl p-5 bg-slate-900/60 space-y-3">
+      <span class="inline-block text-xs px-2.5 py-1 rounded bg-sky-500/15 text-sky-300">DOM Practice</span>
+      <h3 class="text-lg font-semibold">Theme Toggle &amp; Form Validator</h3>
+      <p class="text-sm text-slate-400">
+        Client-side dark/light switching and empty-name / invalid-email checks with live status text.
+      </p>
+      <p class="text-xs text-slate-500">JavaScript · DOM</p>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="border border-slate-800 rounded-xl p-5 bg-slate-900/60 space-y-3">
+      <span class="inline-block text-xs px-2.5 py-1 rounded bg-sky-500/15 text-sky-300">UI Practice</span>
+      <h3 class="text-lg font-semibold">Responsive Card Grid &amp; UI</h3>
+      <p class="text-sm text-slate-400">
+        3-column desktop to 1-column mobile card layout with hover states and accessible form labels.
+      </p>
+      <p class="text-xs text-slate-500">Responsive Grid · Accessibility</p>
+    </article>
+  </div>
+</section>
+			</div>
+		</section>
+
+		<section id="contact" class="space-y-4 max-w-lg">
+			<h2 class="text-2xl font-semibold">Contact</h2>
+			<form id="contactForm" class="space-y-3" novalidate>
+				<input id="nameInput" type="text" placeholder="Your name" aria-label="Your name" class="w-full px-3 py-2 rounded bg-slate-900 border border-slate-700" />
+				<input id="emailInput" type="email" placeholder="you@example.com" aria-label="Email address" class="w-full px-3 py-2 rounded bg-slate-900 border border-slate-700" />
+				<textarea id="msgInput" rows="4" placeholder="Message" aria-label="Message" class="w-full px-3 py-2 rounded bg-slate-900 border border-slate-700"></textarea>
+				<button type="submit" class="px-4 py-2 rounded bg-sky-500 text-slate-950 font-medium">Send</button>
+				<p id="formStatus" class="text-sm text-amber-400" role="status" aria-live="polite"></p>
+			</form>
+		</section>
+	</main>
+
+	<script>
+		const themeBtn = document.getElementById("themeBtn");
+		themeBtn.addEventListener("click", () => {
+			document.body.classList.toggle("bg-slate-950");
+			document.body.classList.toggle("bg-white");
+			document.body.classList.toggle("text-slate-100");
+			document.body.classList.toggle("text-slate-900");
+			themeBtn.textContent = document.body.classList.contains("bg-white") ? "Dark" : "Light";
+		});
+
+		const form = document.getElementById("contactForm");
+		const statusEl = document.getElementById("formStatus");
+		form.addEventListener("submit", (e) => {
+			e.preventDefault();
+			const name = document.getElementById("nameInput").value.trim();
+			const email = document.getElementById("emailInput").value.trim();
+			const msg = document.getElementById("msgInput").value.trim();
+			if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !msg) {
+				statusEl.textContent = "Please fill in your name, a valid email, and a message.";
+				return;
+			}
+			statusEl.textContent = "Message validated locally (ready to connect backend).";
+			form.reset();
+		});
+	</script>
+	</main
+</body>
+</html>
