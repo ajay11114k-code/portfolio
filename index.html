@@ -105,27 +105,17 @@
 	</main>
 
 	<script>
-		const themeBtn = document.getElementById("themeBtn");
-		themeBtn.addEventListener("click", () => {
-			document.body.classList.toggle("bg-slate-950");
-			document.body.classList.toggle("bg-white");
-			document.body.classList.toggle("text-slate-100");
-			document.body.classList.toggle("text-slate-900");
-			themeBtn.textContent = document.body.classList.contains("bg-white") ? "Dark" : "Light";
-		});
-
 		const form = document.getElementById("contactForm");
-		const statusEl = document.getElementById("formStatus");
 		form.addEventListener("submit", (e) => {
 			e.preventDefault();
 			const name = document.getElementById("nameInput").value.trim();
 			const email = document.getElementById("emailInput").value.trim();
 			const msg = document.getElementById("msgInput").value.trim();
 			if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !msg) {
-				statusEl.textContent = "Please fill in your name, a valid email, and a message.";
+				alert("Please fill in your name, a valid email, and a message.");
 				return;
 			}
-			statusEl.textContent = "Message validated locally (ready to connect backend).";
+			alert("Message validated locally (ready to connect backend).");
 			form.reset();
 		});
 	</script>
